@@ -150,22 +150,27 @@ header .header-content {
     font-weight: 500;
 }
 
-#home .header-content .social {
+/* #home .header-content .social {
     margin: 1rem 0 2rem;
-}
+} */
 
-#home .header-content .social a i {
+#home .header-content .social a {
+      margin: 1rem 0 2rem;
+    display: inline-block;
     font-size: 18px;
-    padding: 10px 20px;
+    padding:10px 20px;
     background-color: var(--primary-color);
     color: #fff;
     border-radius: 10px;
     margin-right: 10px;
     transition: all 0.3s ease;
     align-items: center;
+    align-content: center;
 }
 
-#home .header-content .social a i:hover {
+
+
+#home .header-content .social a:hover {
     background-color: var(--secondary-color);
     transform: scale(0.92);
 }
